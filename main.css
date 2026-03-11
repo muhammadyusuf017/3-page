@@ -1,0 +1,304 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1400px;
+  margin-inline: auto;
+  padding-inline: 2%;
+}
+
+header {
+  padding: 50px 20px;
+  background-color: #232536;
+}
+
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.div {
+  display: flex;
+  gap: 40px;
+}
+
+.header-links {
+  display: flex;
+  gap: 40px;
+}
+
+.header-link {
+  color: white;
+  opacity: 0.7;
+}
+
+.header-btn {
+  border: none;
+  color: #E3BD9F;
+  background-color: #232536;
+}
+
+.company {
+  padding: 50px 20px;
+}
+
+.company-name {
+  font-size: 16px;
+}
+
+.company-name-2 {
+  font-size: 48px;
+  max-width: 600px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.company-name-text {
+  font-size: 16px;
+  max-width: 550px;
+}
+
+.company-images {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.story {
+  padding: 50px 20px;
+}
+
+.story-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.story-name {
+  font-size: 18px;
+}
+
+.story-name-2 {
+  font-size: 36px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.story-text {
+  font-size: 16px;
+  max-width: 450px;
+}
+
+.story-all-logo {
+  padding: 10px 20px;
+}
+
+.story-logos {
+  background-color: #FAFAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.expertise {
+  padding: 70px 20px;
+  background-color: #ECF8F9;
+}
+
+.expertise-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.exp-title-1 {
+  font-size: 16px;
+}
+
+.exp-title-2 {
+  font-size: 48px;
+  max-width: 550px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.exp-text {
+  font-size: 18px;
+  opacity: 0.8;
+  max-width: 550px;
+}
+
+.exp-1 {
+  width: 400px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+
+}
+
+.exp-1-title {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.exp-1-text {
+  font-size: 14px;
+  max-width: 270px;
+}
+
+.exp-2 {
+  width: 400px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+
+}
+
+.exp-3 {
+  width: 400px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+.vision{
+  padding: 50px 0;
+}
+.vision-name{
+  font-size: 16px;
+}
+.vision-title{
+  font-size: 36px;
+  max-width: 650px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.vision-text{
+  font-size: 16px;
+  max-width: 500px;
+}
+.vis-img{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+.meet-name{
+  font-size: 16px;
+}
+.meet-title{
+  font-size: 48px;
+  max-width: 500px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.meet-text{
+  font-size: 16px;
+  max-width: 400px;
+}
+.meet-img{
+  margin-top: 30px;
+}
+
+.new-inner{
+  height: 230px;
+  width: 1280px;
+  gap: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #444CFC;
+}
+.new-info h6{
+  font-size: 16px;
+  color: white;
+
+}
+.new-info h4{
+  font-size: 36px;
+  max-width: 420px;
+  color: white;
+  margin-top: 15px;
+}
+.new-input{
+  width: 400px;
+  height: 60px;
+}
+.make{
+  padding: 50px 20px;
+}
+.make-inner{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.make-info h4{
+  font-size: 48px;
+  color: black;
+  max-width: 400px;
+}
+.make-info h5{
+  font-size: 24px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.make-title3{
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.make-title4{
+  font-size: 18px;
+}
+.make-links{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-right: 150px;
+  line-height: 25px;
+}
+.make-links a{
+  color: black;
+}
+.maked{
+  padding: 50px 20px;
+}.make-last{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.make-last h4{
+  font-size: 16px;
+  max-width: 250px;
+}
+.find{
+  background-color: #FFE6D2;
+  padding: 20px 20px;
+}
+.find-inner{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+.find-ii{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.find-inner h4{
+font-size: 16px;
+}
